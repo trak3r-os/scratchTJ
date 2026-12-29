@@ -13,7 +13,9 @@
 [![Engine: xwax](https://img.shields.io/badge/engine-xwax-555555)](http://www.xwax.co.uk/)
 [![Based on SC1000](https://img.shields.io/badge/based%20on-SC1000-555555)](https://github.com/rasteri/SC1000)
 
-![ScratchTJ assembled](enclosure/images/assembly.png)
+**[Page](https://o3chords.com/scratchtj/)** · **[Scratch in your browser](https://o3chords.com/scratchtj/)** · **[Build it](#quick-start)** · **[Manual](docs/USAGE.md)**
+
+[<img src="docs/images/video.jpg" alt="ScratchTJ on a table while somebody scratches (video on YouTube)" width="760">](https://www.youtube.com/watch?v=dSP_wy3YE4I)
 
 </div>
 
@@ -23,6 +25,10 @@ touch-sensitive metal platter and cut it with a hall-effect scratch fader. A
 small colour screen with a rotary knob gives you the menus, so you never need
 a monitor or a keyboard.
 
+You can try the scratch before you build anything:
+[o3chords.com/scratchtj](https://o3chords.com/scratchtj/) has a deck you move with
+the mouse or a finger, over a beat.
+
 Everything is in this repository: the audio software (C), the Arduino
 firmware, the hardware test tools, and a parametric OpenSCAD enclosure with
 ready-to-print STL files.
@@ -30,12 +36,14 @@ ready-to-print STL files.
 ## Contents
 
 - [Features](#features)
+- [Videos](#videos)
 - [Photos](#photos)
 - [How it works](#how-it-works)
 - [Components](#components)
 - [Repository layout](#repository-layout)
 - [Quick start](#quick-start)
 - [Documentation](#documentation)
+- [One note of a chord](#one-note-of-a-chord)
 - [Credits and license](#credits-and-license)
 
 ## Features
@@ -65,6 +73,15 @@ ready-to-print STL files.
 - **Compact 3D-printed case**: 168 × 168 mm, a stepped top with flat decks,
   9 parts that print without supports and screw together with M2/M3 screws.
 
+## Videos
+
+The video above is the long one (5:39). There are six more, all with the prototype:
+
+| | |
+|---|---|
+| [**Scratch demo**](https://www.youtube.com/watch?v=LH9r2fsUk-c), 2:56 | [**Randomize**](https://www.youtube.com/watch?v=6zyM5B6j0_E), 3:00 |
+| [**Demo scratching**](https://www.youtube.com/watch?v=rufXcn8hjYE), 0:48 | [**A tour of the menus**](https://www.youtube.com/watch?v=jpz3jol8UZQ), 1:01 |
+| [**The Config menu**](https://www.youtube.com/watch?v=uF4GSIXVzZU), 1:13 | [**Build tests**](https://www.youtube.com/watch?v=ob8X8q4Xurs), 0:46 |
 ## Photos
 
 | | |
@@ -75,6 +92,8 @@ ready-to-print STL files.
 | *Inside: Pi + AudioInjector, DuPont wiring, platter axle* | *Arduino Nano reading the fader, touch and buttons* |
 
 ### The new 3D-printed case
+
+![The printed case, put together](enclosure/images/assembly.png)
 
 Renders of the stepped 9-part case (details and print settings in
 [enclosure/README.md](enclosure/README.md)).
@@ -161,7 +180,7 @@ dimensions, the reason for each part, and the wiring:
    overlay) and build:
 
    ```bash
-   git clone <this repository> ~/ScratchTJ
+   git clone https://github.com/trak3r-os/scratchTJ.git ~/ScratchTJ
    cd ~/ScratchTJ/software
    make -j4
    sudo LC_ALL=en_GB.utf8 nice -n -19 ./xwax
@@ -184,6 +203,17 @@ dimensions, the reason for each part, and the wiring:
 | [docs/SOFTWARE.md](docs/SOFTWARE.md) | Threads, modules, serial protocol, configuration files |
 | [enclosure/README.md](enclosure/README.md) | Printed parts, print settings, screw list, platter stack, assembly, editing the model |
 | [hw_test/README.md](hw_test/README.md) | Hardware test programs |
+
+<!-- o3chords: the nine notes -->
+## One note of a chord
+
+Every project at [o3chords.com](https://o3chords.com/) is a note, and three notes make a chord. ScratchTJ is the D of G major.
+
+| Chord | | | |
+|---|---|---|---|
+| **C major** | **C** · [o3Chords](https://o3chords.com/)<br>a chord instrument you build | **E** · [rpi-audio](https://o3chords.com/rpi-audio/)<br>a USB audio box on a Raspberry Pi 5 | **G** · [zero-synth](https://o3chords.com/zero-synth/)<br>a synth on a Raspberry Pi Zero |
+| **F major** | **F** · [track3r-os](https://o3chords.com/track3r-os/)<br>firmware for the Polyend Tracker | **A** · [o3-303](https://o3chords.com/o3-303/)<br>the Tracker as an acid bass machine | **C** · [o3-voc03er](https://o3chords.com/o3-voc03er/)<br>the Tracker as a vocoder |
+| **G major** | **B** · [o3-sdk](https://o3chords.com/o3-sdk/)<br>the kit to write your own | **D** · **ScratchTJ**<br>a scratch deck you can print | **G** · [KuboShow](https://o3chords.com/kuboshow/)<br>live visuals and projection mapping |
 
 ## Credits and license
 
